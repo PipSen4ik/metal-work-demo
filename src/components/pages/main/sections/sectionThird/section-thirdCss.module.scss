@@ -1,0 +1,285 @@
+$base-color-txt: #ECE5DA;
+$opt-color-txt: #F05841;
+$title-color-txt: #1F1F1F;
+$text-color-txt: #1E1E1E;
+
+.colorBCGAndIMAGE {
+  background-color: $base-color-txt;
+}
+
+.wrapper {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-areas:
+          "title"
+          "list"
+          "spotTitle"
+          "spotText"
+          "qualityTitle"
+          "qualityText";
+
+  .title {
+    grid-area: title;
+    margin-bottom: 20px;
+  }
+
+  .list {
+    grid-area: list;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 5px;
+    list-style: none;
+
+    li {
+      padding: 15px 20px 15px 15px;
+      border: 1px solid #000000;
+      border-radius: 10px;
+      display: grid;
+      height: 173px;
+      align-content: space-between;
+
+      div:nth-child(2) {
+        p {
+          font-size: 14px;
+          line-height: 100%;
+        }
+      }
+    }
+  }
+
+  .spotTitle {
+    grid-area: spotTitle;
+    margin-bottom: 5px;
+  }
+
+  .spotText {
+    grid-area: spotText;
+    margin-bottom: 20px;
+  }
+
+  .qualityTitle {
+    grid-area: qualityTitle;
+    margin-bottom: 5px;
+  }
+
+  .qualityText {
+    grid-area: qualityText;
+  }
+
+  .title h2, .title h2 span, .list li div:nth-child(1) h3, .spotTitle, .spotTitle span, .qualityTitle, .qualityTitle span {
+    font-family: Montserrat-Bold, sans-serif;
+    text-transform: uppercase;
+  }
+
+  .title h2, .spotTitle, .qualityTitle {
+    color: $title-color-txt;
+  }
+
+  .list li div:nth-child(2) p, .spotText, .qualityText {
+    color: $text-color-txt;
+  }
+
+  .title h2 span, .list li div:nth-child(1) h3, .spotTitle span, .spotText span, .qualityTitle span, .qualityText span {
+    color: $opt-color-txt;
+  }
+
+  .title h2, .list li div:nth-child(1) h3 {
+    font-size: 24px;
+  }
+
+  .spotTitle, .qualityTitle {
+    font-size: 16px;
+  }
+
+  .list li div:nth-child(2) p, .spotText, .qualityText {
+    font-family: Montserrat-Regular, sans-serif;
+  }
+
+  .spotText, .qualityText {
+    font-size: 12px;
+    line-height: 130%;
+  }
+}
+
+/*Media*/
+
+@media (min-width: 420px) {
+  .wrapper {
+    .list {
+
+      li {
+        padding: 15px 30px 15px 15px;
+        height: 210px;
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .wrapper {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-right: 120px;
+
+    .title {
+      margin-bottom: 40px;
+    }
+
+    .list {
+      margin-bottom: 40px;
+      grid-gap: 15px;
+
+      li {
+        padding: 30px 35px 30px 30px;
+        border-radius: 20px;
+        height: 300px;
+
+        div:nth-child(2) {
+          p {
+            font-size: 20px;
+          }
+        }
+      }
+    }
+
+    .spotTitle {
+      margin-bottom: 10px;
+    }
+
+    .spotText {
+      margin-bottom: 40px;
+    }
+
+    .qualityTitle {
+      margin-bottom: 10px;
+    }
+
+    .title h2, .list li div:nth-child(1) h3 {
+      font-size: 40px;
+    }
+
+    .spotTitle, .qualityTitle {
+      font-size: 32px;
+    }
+
+    .spotText, .qualityText {
+      font-size: 16px;
+    }
+  }
+}
+
+@media (min-width: 1024px) {
+  .colorBCGAndIMAGE {
+    background: $base-color-txt url("../../../../../assets/images/pages/main/sectionThird/bcgImage.svg") no-repeat left center;
+  }
+
+  .wrapper {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-right: 0;
+    grid-template-areas:
+          "title list"
+          "spotTitle spotText"
+          "qualityTitle qualityText";
+    grid-row-gap: 40px;
+    grid-column-gap: 20px;
+    grid-template-columns: 1fr 1fr;
+
+    .title {
+      margin-bottom: 0;
+    }
+
+    .list {
+      margin-bottom: 0;
+      grid-gap: 20px;
+      margin-left: -108px;
+
+      li {
+        padding: 30px 24px 30px 30px;
+      }
+    }
+
+    .spotTitle {
+      margin-bottom: 20px;
+    }
+
+    .spotText {
+      margin-bottom: 20px;
+    }
+
+    .qualityTitle {
+      margin-bottom: 0;
+    }
+
+    .title h2, .list li div:nth-child(1) h3 {
+      font-size: 40px;
+    }
+
+    .spotTitle, .qualityTitle {
+      font-size: 32px;
+    }
+
+    .spotText, .qualityText {
+      font-size: 16px;
+    }
+  }
+}
+
+@media (min-width: 1280px) {
+  .wrapper {
+    margin-top: 60px;
+    margin-bottom: 60px;
+    grid-template-areas:
+          "title list"
+          "spotTitle spotText"
+          "qualityTitle qualityText";
+    grid-column-gap: 66px;
+    grid-template-columns: 1fr 1.1fr;
+
+    .list {
+      margin-left: 0;
+    }
+  }
+}
+
+@media (min-width: 1600px) {
+  .wrapper {
+    margin-top: 90px;
+    margin-bottom: 90px;
+    grid-row-gap: 60px;
+    grid-column-gap: 149px;
+    grid-template-columns: 1fr 1.1fr;
+
+    .list {
+      grid-gap: 30px;
+
+      li {
+        padding: 30px 37px 30px 30px;
+        height: 360px;
+      }
+    }
+
+    .spotTitle {
+      margin-bottom: 30px;
+    }
+
+    .spotText {
+      margin-bottom: 30px;
+    }
+
+    .title h2, .list li div:nth-child(1) h3 {
+      font-size: 48px;
+    }
+
+    .spotTitle, .qualityTitle {
+      font-size: 36px;
+    }
+
+    .spotText, .qualityText {
+      font-size: 20px;
+      line-height: 30px;
+    }
+  }
+}

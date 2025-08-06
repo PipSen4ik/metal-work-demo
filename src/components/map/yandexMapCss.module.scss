@@ -1,0 +1,42 @@
+.yanMap {
+  position: relative;
+  filter: grayscale(0.3);
+
+  .yanMapTOP {
+    position: absolute;
+    opacity: 83%;
+    background-color: #FFFFFF;
+    mix-blend-mode: difference;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+  }
+}
+
+/*Media*/
+
+@media (min-width: 768px) {
+
+}
+
+@media (min-width: 1024px) {
+
+}
+
+@media (min-width: 1280px) {
+
+}
+
+@media (min-width: 1600px) {
+
+
+}
+
+@media (min-width: 1920px) {
+
+}
+
+@media (min-width: 2560px) {
+
+}

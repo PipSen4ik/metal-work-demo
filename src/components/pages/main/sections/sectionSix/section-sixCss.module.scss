@@ -1,0 +1,92 @@
+$base-color-txt: #ECE5DA;
+$opt-color-txt: #F05841;
+$title-color-txt: #1F1F1F;
+$text-color-txt: #1E1E1E;
+
+.colorBCG {
+  background-color: $base-color-txt;
+}
+
+.wrapper {
+  margin-bottom: 20px;
+
+  .title {
+    h2 {
+      text-transform: uppercase;
+      color: $title-color-txt;
+      font-size: 24px;
+
+      span {
+        color: $opt-color-txt;
+      }
+    }
+  }
+
+  .title h2, .title h2 span {
+    font-family: Montserrat-Bold, sans-serif;
+  }
+}
+
+/*Media*/
+
+@media (min-width: 420px) {
+  .wrapper {
+    margin-bottom: 20px;
+
+    .title {
+      margin-bottom: 7px;
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .wrapper {
+    margin-bottom: 40px;
+
+    .title {
+      margin-bottom: 0;
+
+      h2 {
+        font-size: 40px;
+      }
+    }
+  }
+}
+
+@media (min-width: 1024px) {
+  .wrapper {
+
+    .title {
+      margin-bottom: 6px;
+    }
+  }
+}
+
+@media (min-width: 1280px) {
+  .wrapper {
+    margin-bottom: 60px;
+
+    .title {
+      margin-bottom: 20px;
+    }
+  }
+}
+
+@media (min-width: 1600px) {
+  .wrapper {
+    margin-bottom: 90px;
+
+    .title {
+      margin-bottom: 30px;
+
+      h2 {
+        font-size: 48px;
+      }
+    }
+
+    .imgMap {
+      margin-left: 119px;
+      margin-right: 119px;
+    }
+  }
+}

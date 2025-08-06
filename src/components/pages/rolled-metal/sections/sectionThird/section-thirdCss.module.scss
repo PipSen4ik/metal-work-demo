@@ -1,0 +1,61 @@
+.BCGAndIMAGE {
+  position: relative;
+  height: 192px;
+
+  video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  img{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    right: 0;
+    margin: 0 auto ;
+    width: 32px;
+    height: auto;
+  }
+}
+
+/*Media*/
+
+@media (min-width: 420px) {
+  .BCGAndIMAGE {
+    height: 252px;
+
+    img{
+      width: 64px;
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .BCGAndIMAGE {
+    height: 460px;
+
+    img{
+      width: 100px;
+    }
+  }
+}
+
+@media (min-width: 1024px) {
+  .BCGAndIMAGE {
+    height: 614px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .BCGAndIMAGE {
+    height: 766px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .BCGAndIMAGE {
+    height: 958px;
+  }
+}

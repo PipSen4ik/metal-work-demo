@@ -1,0 +1,150 @@
+$base-color-txt: #ECE5DA;
+$opt-color-txt: #F05841;
+$title-color-txt: #1F1F1F;
+$text-color-txt: #1E1E1E;
+
+.colorBCG {
+  background-color: $base-color-txt;
+  margin-top: 89px;
+}
+
+.wrapper {
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+  .title {
+    color: $title-color-txt;
+    text-transform: uppercase;
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .list {
+    list-style: none;
+
+    li {
+      margin-bottom: 20px;
+
+      .titleOfList {
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+    }
+
+    ol {
+      list-style: none;
+
+      li {
+        margin-bottom: 10px;
+
+        p {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+
+  .list li .titleOfList, .list ol li p {
+    color: $text-color-txt;
+  }
+
+  .title span, .list ol li span {
+    color: $opt-color-txt;
+  }
+
+  .list ol li p, .list ol li span {
+    font-family: Montserrat-Regular, sans-serif;
+  }
+
+  .title, .title span, .list li .titleOfList {
+    font-family: Montserrat-Bold, sans-serif;
+  }
+}
+
+/*Media*/
+
+@media (min-width: 768px) {
+  .colorBCG{
+    margin-top: 77px;
+  }
+  .wrapper {
+    margin-top: 40px;
+    margin-bottom: 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .wrapper {
+    margin-top: 60px;
+    margin-bottom: 60px;
+
+    .title {
+      font-size: 40px;
+      margin-bottom: 40px;
+    }
+
+    .list {
+      li {
+        margin-bottom: 40px;
+
+        .titleOfList {
+          font-size: 20px;
+          margin-bottom: 20px;
+        }
+      }
+
+      ol {
+
+        li {
+          margin-bottom: 20px;
+
+          p {
+            font-size: 16px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1280px) {
+  .wrapper {
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-right: 92px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .wrapper {
+    margin-top: 120px;
+    margin-bottom: 120px;
+    margin-right: 238px;
+
+    .title {
+      font-size: 48px;
+      margin-bottom: 60px;
+    }
+
+    .list {
+      li {
+        margin-bottom: 60px;
+
+        .titleOfList {
+          font-size: 24px;
+          margin-bottom: 30px;
+        }
+      }
+
+      ol {
+        li {
+          margin-bottom: 30px;
+
+          p {
+            font-size: 20px;
+          }
+        }
+      }
+    }
+  }
+}

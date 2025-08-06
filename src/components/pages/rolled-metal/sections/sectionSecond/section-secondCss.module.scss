@@ -1,0 +1,381 @@
+$base-color-txt: #ECE5DA;
+$opt-color-txt: #F05841;
+
+.colorBCG {
+  background-color: $base-color-txt;
+}
+
+.title {
+  h1 {
+    font-family: Montserrat-Bold, sans-serif;
+    font-size: 24px;
+    color: #1F1F1F;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  h1, p {
+    text-transform: uppercase;
+  }
+
+  p {
+    font-family: Montserrat-Regular, sans-serif;
+    font-size: 8px;
+    color: $opt-color-txt;
+    margin-bottom: 15px;
+  }
+}
+
+.catalog {
+  margin-bottom: 20px;
+
+  ul.material {
+    margin-bottom: 15px;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+
+    li {
+      border: 1px solid #000000;
+
+      p {
+        font-family: Montserrat-Regular, sans-serif;
+        font-size: 16px;
+        color: #1F1F1F;
+        padding: 5px 15px 5px 15px;
+      }
+    }
+  }
+
+  ul.type {
+    display: grid;
+    grid-row-gap: 10px;
+    grid-template-areas:
+    "type1"
+    "type2"
+    "type3"
+    "type4"
+    "type5";
+
+    li {
+      background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -50vw -35vh;
+      background-size: cover;
+      display: flex;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid #000000;
+      height: 240px;
+      align-items: flex-end;
+
+      &:nth-child(2) {
+        background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -4vw center;
+        background-size: cover;
+
+        .image {
+          top: 5px;
+        }
+      }
+
+      &:nth-child(3), &:nth-child(5) {
+        background: none;
+      }
+
+      &:nth-child(4) {
+        background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -10vw center;
+        background-size: cover;
+      }
+
+      &:not(:first-child) {
+        height: 166px;
+      }
+
+      h2 {
+        font-family: Montserrat-Bold, sans-serif;
+        font-size: 24px;
+        color: #1F1F1F;
+        text-transform: uppercase;
+        z-index: 1;
+        margin-left: 10px;
+        margin-bottom: 10px;
+      }
+
+      .image {
+        position: absolute;
+        bottom: 25%;
+        top: 0;
+        right: -10%;
+
+        span {
+          height: 100% !important;
+        }
+
+        img {
+          height: 100% !important;
+        }
+      }
+    }
+  }
+}
+
+.type1 {
+  grid-area: type1;
+}
+
+.type2 {
+  grid-area: type2;
+}
+
+.type3 {
+  grid-area: type3;
+}
+
+.type4 {
+  grid-area: type4;
+}
+
+.type5 {
+  grid-area: type5;
+}
+
+/*Media*/
+
+@media (min-width: 420px) {
+  .catalog {
+    ul.type {
+      li {
+        background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -45vw -35vh;
+        background-size: cover;
+
+        &:nth-child(2) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -5vw center;
+          background-size: cover;
+        }
+
+        &:nth-child(4) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -5vw center;
+          background-size: cover;
+        }
+
+        h2 {
+          margin-left: 20px;
+        }
+
+        .image {
+          right: 0;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .title {
+
+    p {
+      font-size: 12px;
+      margin-bottom: 20px;
+    }
+  }
+
+  .catalog {
+    margin-bottom: 40px;
+
+    ul.material {
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    ul.type {
+      grid-gap: 15px;
+      grid-template-areas:
+      "type1 type2"
+      "type1 type3"
+      "type4 type5";
+
+      li {
+        height: 347px;
+        background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -25vw -20vh;
+        background-size: cover;
+
+        &:nth-child(2) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -5vw center;
+          background-size: cover;
+        }
+
+        &:nth-child(4) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -4vw center;
+          background-size: cover;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1024px) {
+  .title {
+    h1 {
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 12px;
+      margin-bottom: 20px;
+    }
+  }
+
+  .catalog {
+    margin-bottom: 60px;
+
+    ul.material {
+      gap: 22px;
+
+      li {
+        width: 171px;
+
+        p {
+          text-align: center;
+          font-size: 20px;
+        }
+      }
+    }
+
+    ul.type {
+      grid-gap: 20px;
+
+      li {
+        height: 462px;
+        background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -25vw -20vw;
+        background-size: cover;
+
+        &:nth-child(2) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -6vw center;
+          background-size: cover;
+        }
+
+        &:nth-child(4) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -7vw center;
+          background-size: cover;
+        }
+
+        &:not(:first-child) {
+          height: 221px;
+        }
+
+        h2 {
+          font-size: 32px;
+          margin-bottom: 20px;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1280px) {
+  .catalog {
+
+    ul.material {
+      gap: 30px;
+
+      li {
+        width: 177px;
+      }
+    }
+
+    ul.type {
+      li {
+        height: 570px;
+        background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -23vw -30vh;
+        background-size: cover;
+
+        &:nth-child(2) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -6vw center;
+          background-size: cover;
+        }
+
+        &:nth-child(4) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -5vw center;
+          background-size: cover;
+        }
+
+        &:not(:first-child) {
+          height: 275px;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1600px) {
+  .title {
+    h1 {
+      font-size: 48px;
+    }
+
+    p {
+      font-size: 16px;
+      margin-bottom: 40px;
+    }
+  }
+  .catalog {
+    ul.material {
+
+      li {
+        width: 199px;
+
+        p {
+          padding: 10px 20px 10px 20px;
+          font-size: 24px;
+        }
+      }
+    }
+
+    ul.type {
+      li {
+        height: 670px;
+        background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -18vw -50vh;
+        background-size: cover;
+
+        &:nth-child(2) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -8vw center;
+          background-size: cover;
+        }
+
+        &:nth-child(4) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -5vw center;
+          background-size: cover;
+        }
+
+        &:not(:first-child) {
+          height: 320px;
+        }
+
+        h2 {
+          font-size: 36px;
+          margin-left: 40px;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 2560px) {
+  .catalog {
+    ul.type {
+      li {
+        background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat -14vw -40vh;
+        background-size: cover;
+
+        &:nth-child(2) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat 1vw center;
+          background-size: cover;
+        }
+
+        &:nth-child(4) {
+          background: url("../../../../../assets/images/pages/rolled-metal/sectionSecond/line.svg") no-repeat 2vw center;
+          background-size: cover;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,147 @@
+$base-color-txt: #ECE5DA;
+$opt-color-txt: #F05841;
+
+.colorBCG {
+  background-color: $base-color-txt;
+}
+
+.titleAndArrows {
+  display: grid;
+  align-items: center;
+  grid-template-columns: max-content auto;
+  justify-content: space-between;
+
+  .arrowsForSwiper {
+    display: flex;
+
+    .amountSlides {
+      display: none;
+      align-self: center;
+      font-family: Montserrat-Regular, sans-serif;
+      color: #1F1F1F;
+    }
+
+    svg {
+      width: 26px;
+      height: auto;
+      cursor: pointer;
+
+      &:nth-child(2) {
+        margin-right: 5px;
+      }
+    }
+  }
+}
+
+.title {
+  h1 {
+    font-family: Montserrat-Bold, sans-serif;
+    font-size: 24px;
+    color: #1F1F1F;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  h1, p {
+    text-transform: uppercase;
+  }
+
+  p {
+    font-family: Montserrat-Regular, sans-serif;
+    font-size: 8px;
+    color: $opt-color-txt;
+    margin-bottom: 15px;
+  }
+}
+
+.swiper {
+  padding-bottom: 20px;
+}
+
+/*Media*/
+
+@media (hover:hover){
+  .titleAndArrows {
+    .arrowsForSwiper {
+      svg {
+        path{
+          transition: 200ms ease-in-out;
+        }
+
+        &:hover{
+          circle{
+            fill: $opt-color-txt;
+          }
+          path{
+            stroke: $base-color-txt;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .title {
+    h1 {
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 12px;
+      margin-bottom: 30px;
+    }
+  }
+
+  .titleAndArrows {
+    .arrowsForSwiper {
+      .amountSlides {
+        display: initial;
+        font-size: 36px;
+        margin-right: 13px;
+      }
+
+      svg {
+        width: 42px;
+
+        &:nth-child(2) {
+          margin-right: 10px;
+        }
+      }
+    }
+  }
+
+  .swiper {
+    padding-bottom: 40px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .swiper {
+    padding-bottom: 60px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .title {
+    h1 {
+      font-size: 48px;
+    }
+
+    p {
+      font-size: 16px;
+      margin-bottom: 40px;
+    }
+  }
+
+  .titleAndArrows {
+    .arrowsForSwiper {
+      svg {
+        width: 48px;
+      }
+    }
+  }
+}
+
+@media (min-width: 1920px) {
+}

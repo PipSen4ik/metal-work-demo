@@ -1,0 +1,257 @@
+$base-color-txt: #ECE5DA;
+$opt-color-txt: #F05841;
+$title-color-txt: #1F1F1F;
+$text-color-txt: #1E1E1E;
+
+.colorBCG {
+  background-color: $base-color-txt;
+}
+
+.wrapper {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-areas:
+          "title"
+          "description"
+          "list";
+
+  .title {
+    grid-area: title;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: $title-color-txt;
+  }
+
+  .description {
+    grid-area: description;
+    margin-bottom: 10px;
+
+    img {
+      height: 20px;
+      margin-bottom: 5px;
+      width: fit-content;
+    }
+
+    p {
+      font-size: 12px;
+      line-height: 160%;
+    }
+  }
+
+  .list {
+    grid-area: list;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr;
+    list-style: none;
+
+    .item.itemTitle {
+      div:nth-child(1) {
+        h3 {
+          color: $base-color-txt;
+        }
+      }
+
+      background-color: $opt-color-txt;
+      border-color: $opt-color-txt;
+    }
+
+    .item {
+      position: relative;
+      padding: 15px 20px 20px 20px;
+      border: 1px solid #000000;
+      border-radius: 10px;
+      height: 210px;
+
+      div:nth-child(1) {
+        margin-bottom: 2px;
+
+        h3 {
+          font-size: 14px;
+        }
+      }
+
+      img {
+        position: absolute;
+        width: 82px;
+        height: auto;
+        right: 19px;
+        bottom: 19px;
+      }
+
+      div:nth-child(2) {
+        p {
+          font-size: 8px;
+          line-height: 130%;
+        }
+      }
+    }
+  }
+
+  .title h2, .title h2 span, .list .item div:nth-child(1) h3 span, .list .item.itemTitle div:nth-child(1) h3 {
+    font-size: 24px;
+  }
+
+  .title h2, .title h2 span, .list .item div:nth-child(1) h3 span {
+    font-family: Montserrat-Bold, sans-serif;
+  }
+
+  .title h2 span, .list .item div:nth-child(1) h3 span {
+    color: $opt-color-txt;
+  }
+
+  .list .item div:nth-child(1) h3, .list .item div:nth-child(1) h3, .description p, .list .item div:nth-child(2) p {
+    font-family: Montserrat-Regular, sans-serif;
+    color: $text-color-txt;
+  }
+}
+
+/*Media*/
+
+@media (min-width: 768px) {
+  .wrapper {
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+    .title {
+      margin-bottom: 20px;
+    }
+
+    .description {
+      margin-bottom: 20px;
+
+      p {
+        font-size: 16px;
+      }
+    }
+
+    .list {
+      grid-gap: 15px;
+      grid-template-columns: 1fr 1fr;
+
+      .item {
+        border-radius: 20px;
+        height: 280px;
+
+        div:nth-child(1) {
+          margin-bottom: 10px;
+
+          h3 {
+            font-size: 20px;
+          }
+        }
+
+        img {
+          width: 96px;
+          right: 29px;
+        }
+
+        div:nth-child(2) {
+          p {
+            font-size: 12px;
+          }
+        }
+      }
+    }
+
+    .title h2, .title h2 span, .list .item div:nth-child(1) h3 span, .list .item.itemTitle div:nth-child(1) h3 {
+      font-size: 40px;
+    }
+  }
+}
+
+@media (min-width: 1024px) {
+  .wrapper {
+    grid-template-areas:
+          "title description"
+          "list list";
+    grid-row-gap: 20px;
+
+    .title {
+      margin-bottom: 0;
+    }
+
+    .description {
+      margin-bottom: 0;
+      align-self: self-end;
+    }
+  }
+}
+
+@media (min-width: 1280px) {
+  .wrapper {
+    grid-template-areas:
+          "title title description"
+          "list list list";
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-row-gap: 40px;
+    grid-column-gap: 20px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+
+    .list {
+      grid-gap: 20px;
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  }
+}
+
+@media (min-width: 1600px) {
+  .wrapper {
+    grid-row-gap: 60px;
+    grid-column-gap: 30px;
+    margin-top: 90px;
+    margin-bottom: 90px;
+
+    .title {
+      grid-area: title;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .description {
+      img {
+        height: 24px;
+      }
+
+      p {
+        font-size: 20px;
+      }
+    }
+
+    .list {
+      grid-gap: 30px;
+    }
+
+    .list {
+      grid-gap: 30px;
+
+      .item {
+        padding: 15px 30px 30px 30px;
+        height: 327px;
+
+        div:nth-child(1) {
+          h3 {
+            font-size: 24px;
+          }
+        }
+
+        img {
+          width: 128px;
+          right: 39px;
+        }
+
+        div:nth-child(2) {
+          p {
+            font-size: 16px;
+          }
+        }
+      }
+    }
+
+    .title h2, .title h2 span, .list .item div:nth-child(1) h3 span, .list .item.itemTitle div:nth-child(1) h3 {
+      font-size: 48px;
+    }
+  }
+}

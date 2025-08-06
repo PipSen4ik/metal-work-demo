@@ -1,0 +1,44 @@
+.clickToTop {
+  position: fixed;
+  right: 3vw;
+  bottom: 2vw;
+  z-index: 9999999999;
+  cursor: pointer;
+  width: 40px;
+  height: auto;
+}
+
+
+/*Media*/
+
+@media (min-width: 768px) {
+  .clickToTop {
+    right: calc(3vw + 8px);
+    bottom: 2vw;
+    width: 44px;
+    transition: 200ms ease-in-out;
+    &:hover{
+      transform: scale(1.2);
+    }
+  }
+}
+
+@media (min-width: 1280px) {
+  .clickToTop {
+    right: calc(6vw + 5px);
+    bottom: 2vw;
+    width: 48px;
+  }
+}
+
+@media (min-width: 1600px) {
+
+}
+
+@media (min-width: 1920px) {
+
+}
+
+@media (min-width: 2560px) {
+
+}

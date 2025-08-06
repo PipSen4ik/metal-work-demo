@@ -1,0 +1,245 @@
+$base-color-txt: #ECE5DA;
+$opt-color-txt: #F05841;
+$title-color-txt: #1F1F1F;
+$text-color-txt: #1E1E1E;
+
+.colorBCGAndIMAGE {
+  background-color: $base-color-txt;
+}
+
+.wrapper {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-areas:
+          "title"
+          "list"
+          "description";
+
+  .title {
+    grid-area: title;
+    margin-bottom: 20px;
+  }
+
+  .list {
+    grid-area: list;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: 148px 148px;
+    grid-gap: 5px;
+    list-style: none;
+
+    li {
+      padding: 12px;
+      border: 1px solid #000000;
+      border-radius: 10px;
+      display: grid;
+      height: 166px;
+      align-content: space-between;
+
+      div {
+        &:nth-child(2) {
+          img {
+            width: 120px;
+            height: auto;
+          }
+        }
+      }
+    }
+  }
+
+  .description {
+    grid-area: description;
+    margin-bottom: 5px;
+
+    span {
+      color: $opt-color-txt;
+    }
+
+    img {
+      height: 20px;
+      margin-bottom: 5px;
+      width: fit-content;
+    }
+
+    p {
+      font-size: 12px;
+      line-height: 160%;
+      font-family: Montserrat-Regular, sans-serif;
+      color: $text-color-txt;
+    }
+  }
+
+  .title h2, .title h2 span, .list li div:nth-child(1) h3 {
+    font-family: Montserrat-Bold, sans-serif;
+    text-transform: uppercase;
+  }
+
+  .title h2 {
+    color: $title-color-txt;
+  }
+
+  .title h2 span {
+    color: $opt-color-txt;
+  }
+
+  .list li div:nth-child(1) h3 {
+    color: $title-color-txt;
+  }
+
+  .title h2 {
+    font-size: 24px;
+  }
+
+  .list li div:nth-child(1) h3 {
+    font-size: 12px;
+  }
+}
+
+/*Media*/
+
+@media (min-width: 420px) {
+  .wrapper {
+    .list {
+      grid-template-columns: 166px 166px;
+      grid-gap: 10px;
+
+      li {
+        padding: 15px;
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .wrapper {
+    grid-template-areas:
+          "title list"
+          "description list";
+    margin-top: 40px;
+    margin-bottom: 40px;
+    grid-template-columns: 1fr 1fr;
+
+    .title {
+      margin-bottom: 0;
+    }
+
+    .list {
+      grid-gap: 15px;
+      margin-bottom: 0;
+      justify-self: self-end;
+
+      li {
+        padding: 20px;
+        border-radius: 20px;
+      }
+    }
+
+    .description {
+      align-self: self-end;
+
+      p {
+        font-size: 12px;
+      }
+    }
+  }
+}
+
+@media (min-width: 1024px) {
+  .colorBCGAndIMAGE {
+    background: $base-color-txt url("../../../../../assets/images/pages/main/sectionThird/bcgImage.svg") no-repeat left center;
+  }
+
+  .wrapper {
+    .list {
+      grid-template-columns: 221px 221px;
+      grid-gap: 20px;
+
+      li {
+        height: 250px;
+
+        div {
+          &:nth-child(2) {
+            img {
+              width: 160px;
+            }
+          }
+        }
+      }
+    }
+
+    .description {
+      p {
+        font-size: 16px;
+      }
+    }
+
+    .title h2 {
+      font-size: 36px;
+    }
+
+    .list li div:nth-child(1) h3 {
+      font-size: 16px;
+    }
+  }
+}
+
+@media (min-width: 1280px) {
+  .wrapper {
+    margin-top: 60px;
+    margin-bottom: 60px;
+
+    .list {
+      grid-template-columns: 275px 275px;
+
+      li {
+        padding: 30px;
+        height: 360px;
+      }
+    }
+
+    .title h2 {
+      font-size: 40px;
+    }
+
+    .list li div:nth-child(1) h3 {
+      font-size: 20px;
+    }
+  }
+}
+
+@media (min-width: 1600px) {
+  .wrapper {
+    margin-top: 90px;
+    margin-bottom: 90px;
+
+    .list {
+      grid-gap: 30px;
+      grid-template-columns: 327px 327px;
+
+      li {
+        div {
+          &:nth-child(2) {
+            img {
+              width: 190px;
+            }
+          }
+        }
+      }
+    }
+
+    .description {
+      img {
+        height: 24px;
+      }
+
+      p {
+        font-size: 20px;
+      }
+    }
+
+    .list li div:nth-child(1) h3 {
+      font-size: 24px;
+    }
+  }
+}

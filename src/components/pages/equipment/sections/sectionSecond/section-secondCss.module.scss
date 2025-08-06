@@ -1,0 +1,287 @@
+$base-color-txt: #ECE5DA;
+$opt-color-txt: #F05841;
+
+.colorBCG {
+  background-color: $base-color-txt;
+}
+
+.title {
+  h1 {
+    font-family: Montserrat-Bold, sans-serif;
+    font-size: 24px;
+    color: #1F1F1F;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  h1, p {
+    text-transform: uppercase;
+  }
+
+  p {
+    font-family: Montserrat-Regular, sans-serif;
+    font-size: 8px;
+    color: $opt-color-txt;
+    margin-bottom: 15px;
+  }
+}
+
+.catalog {
+  margin-bottom: 20px;
+
+  ul.type {
+    display: grid;
+    grid-row-gap: 10px;
+    grid-template-areas:
+    "type1"
+    "type2"
+    "type3"
+    "type4";
+
+    li {
+      background: url("../../../../../assets/images/pages/equipment/sectionSecond/line.svg") no-repeat -50vw -35vh;
+      background-size: cover;
+      display: flex;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid #000000;
+      height: 300px;
+      align-items: flex-end;
+
+      img {
+        margin-top: 10px;
+        width: 300px;
+        height: auto;
+      }
+
+      &:nth-child(3) {
+        img {
+          width: 400px;
+        }
+      }
+
+      &:nth-child(2), &:nth-child(3) {
+        background: none;
+      }
+
+      &:nth-child(4) {
+        background: url("../../../../../assets/images/pages/equipment/sectionSecond/line2.svg") no-repeat 40vw center;
+        background-size: cover;
+      }
+
+      h2 {
+        font-family: Montserrat-Bold, sans-serif;
+        font-size: 24px;
+        color: #1F1F1F;
+        text-transform: uppercase;
+        z-index: 1;
+        margin-left: 10px;
+        margin-bottom: 10px;
+      }
+
+      .image {
+        position: absolute;
+        bottom: 25%;
+        top: 0;
+        right: -10%;
+      }
+    }
+  }
+}
+
+.type1 {
+  grid-area: type1;
+}
+
+.type2 {
+  grid-area: type2;
+}
+
+.type3 {
+  grid-area: type3;
+}
+
+.type4 {
+  grid-area: type4;
+}
+
+/*Media*/
+
+@media (min-width: 420px) {
+  .catalog {
+    ul.type {
+      li {
+        background: url("../../../../../assets/images/pages/equipment/sectionSecond/line.svg") no-repeat -65vw -45vh;
+        background-size: cover;
+
+        &:nth-child(2) {
+          img {
+            width: 400px;
+          }
+        }
+
+        h2 {
+          margin-left: 20px;
+        }
+
+        .image {
+          right: 0;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .title {
+
+    p {
+      font-size: 12px;
+      margin-bottom: 20px;
+    }
+  }
+
+  .catalog {
+    margin-bottom: 40px;
+
+    ul.type {
+      grid-gap: 15px;
+      grid-template-areas:
+      "type1 type2"
+      "type3 type4";
+      grid-template-columns: 1fr 1fr;
+
+      li {
+        height: 347px;
+        background: url("../../../../../assets/images/pages/equipment/sectionSecond/line.svg") no-repeat -25vw -40vh;
+        background-size: cover;
+
+        &:nth-child(4) {
+          background: url("../../../../../assets/images/pages/equipment/sectionSecond/line2.svg") no-repeat 20vw center;
+          background-size: cover;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1024px) {
+  .title {
+    h1 {
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 12px;
+      margin-bottom: 20px;
+    }
+  }
+
+  .catalog {
+    margin-bottom: 60px;
+
+    ul.type {
+      grid-gap: 20px;
+      grid-template-areas:
+      "type1 type1 type1 type1 type2 type2 type2"
+      "type3 type3 type3 type4 type4 type4 type4";
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+
+      li {
+        height: 400px;
+        background: url("../../../../../assets/images/pages/equipment/sectionSecond/line.svg") no-repeat -35vw -30vw;
+        background-size: cover;
+
+        &:nth-child(1), &:nth-child(4) {
+          img {
+            width: 450px;
+          }
+        }
+
+        img {
+          margin-top: 20px;
+          margin-bottom: 60px;
+        }
+
+        h2 {
+          font-size: 32px;
+          margin-bottom: 20px;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1280px) {
+  .catalog {
+
+    ul.type {
+      li {
+        height: 500px;
+        background: url("../../../../../assets/images/pages/equipment/sectionSecond/line.svg") no-repeat -35vw -50vh;
+        background-size: cover;
+
+        &:nth-child(1), &:nth-child(2), &:nth-child(3), &:nth-child(4) {
+          img {
+            width: 500px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1600px) {
+  .title {
+    h1 {
+      font-size: 48px;
+    }
+
+    p {
+      font-size: 16px;
+      margin-bottom: 40px;
+    }
+  }
+  .catalog {
+
+    ul.type {
+      li {
+        background: url("../../../../../assets/images/pages/equipment/sectionSecond/line.svg") no-repeat -35vw -60vh;
+        background-size: cover;
+
+        &:nth-child(1), &:nth-child(2), &:nth-child(3), &:nth-child(4) {
+          img {
+            width: 600px;
+          }
+        }
+
+        h2 {
+          font-size: 36px;
+          margin-left: 40px;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1920px) {
+  .catalog {
+    ul.type {
+      li {
+        background: url("../../../../../assets/images/pages/equipment/sectionSecond/line.svg") no-repeat -30vw -65vh;
+        background-size: cover;
+      }
+    }
+  }
+}
+
+@media (min-width: 2560px) {
+  .catalog {
+    ul.type {
+      li {
+        background: url("../../../../../assets/images/pages/equipment/sectionSecond/line.svg") no-repeat -20vw -65vh;
+        background-size: cover;
+      }
+    }
+  }
+}

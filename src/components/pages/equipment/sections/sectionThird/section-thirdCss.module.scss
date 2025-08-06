@@ -1,0 +1,211 @@
+$base-color-txt: #ECE5DA;
+$opt-color-txt: #F05841;
+
+.colorBCG {
+  background-color: $base-color-txt;
+}
+
+.titleAndArrows {
+  display: grid;
+  align-items: center;
+  grid-template-areas:
+  "title"
+  "arrows"
+  "material";
+
+
+  .arrowsForSwiper {
+    grid-area: arrows;
+    margin-bottom: 15px;
+    display: flex;
+
+    .amountSlides {
+      display: none;
+      align-self: center;
+      font-family: Montserrat-Regular, sans-serif;
+      color: #1F1F1F;
+    }
+
+    svg {
+      width: 26px;
+      height: auto;
+      cursor: pointer;
+
+      &:nth-child(2) {
+        margin-right: 5px;
+      }
+    }
+  }
+
+  ul.material {
+    grid-area: material;
+    margin-bottom: 15px;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+
+    li {
+      border: 1px solid #000000;
+
+      &:nth-child(1) {
+        border-color: $opt-color-txt;
+        background-color: $opt-color-txt;
+
+        p {
+          color: $base-color-txt;
+        }
+      }
+
+      p {
+        font-family: Montserrat-Regular, sans-serif;
+        font-size: 16px;
+        color: #1F1F1F;
+        padding: 5px 15px 5px 15px;
+      }
+    }
+  }
+}
+
+.title {
+  grid-area: title;
+
+  h1 {
+    font-family: Montserrat-Bold, sans-serif;
+    font-size: 24px;
+    color: #1F1F1F;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  h1, p {
+    text-transform: uppercase;
+  }
+
+  p {
+    font-family: Montserrat-Regular, sans-serif;
+    font-size: 8px;
+    color: $opt-color-txt;
+    margin-bottom: 15px;
+  }
+}
+
+/*Media*/
+
+@media (hover: hover) {
+  .titleAndArrows {
+    .arrowsForSwiper {
+      svg {
+        path {
+          transition: 200ms ease-in-out;
+        }
+
+        &:hover {
+          circle {
+            fill: $opt-color-txt;
+          }
+
+          path {
+            stroke: $base-color-txt;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .title {
+    h1 {
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 12px;
+      margin-bottom: 30px;
+    }
+  }
+
+  .titleAndArrows {
+    .arrowsForSwiper {
+      .amountSlides {
+        display: initial;
+        font-size: 36px;
+        margin-right: 13px;
+      }
+
+      svg {
+        width: 42px;
+
+        &:nth-child(2) {
+          margin-right: 10px;
+        }
+      }
+    }
+
+    ul.material {
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+  }
+}
+
+@media (min-width: 1024px) {
+  .titleAndArrows {
+    ul.material {
+      gap: 22px;
+
+      li {
+
+        p {
+          text-align: center;
+          font-size: 20px;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1280px) {
+
+  .titleAndArrows {
+    ul.material {
+      gap: 30px;
+    }
+  }
+}
+
+@media (min-width: 1600px) {
+  .title {
+    h1 {
+      font-size: 48px;
+    }
+
+    p {
+      font-size: 16px;
+      margin-bottom: 40px;
+    }
+  }
+
+  .titleAndArrows {
+    .arrowsForSwiper {
+      svg {
+        width: 48px;
+      }
+    }
+
+    ul.material {
+
+      li {
+
+        p {
+          padding: 10px 20px 10px 20px;
+          font-size: 24px;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1920px) {
+}

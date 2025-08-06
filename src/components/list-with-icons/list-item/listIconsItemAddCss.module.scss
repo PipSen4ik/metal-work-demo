@@ -1,0 +1,45 @@
+li.item {
+  &:not(:last-child) {
+    margin-bottom: 10px;
+  }
+
+  div {
+    &:nth-child(2) {
+      p {
+        font-size: 8px;
+      }
+    }
+  }
+}
+
+/*Media*/
+
+@media (min-width: 768px) {
+  li.item {
+
+    &:not(:last-child) {
+      margin-bottom: 10px;
+    }
+
+    div {
+      &:nth-child(2) {
+        p {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1600px) {
+  li.item {
+
+    div {
+      &:nth-child(2) {
+        p {
+          font-size: 16px;
+        }
+      }
+    }
+  }
+}
